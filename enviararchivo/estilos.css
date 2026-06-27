@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #ffffff;
+    font-size: 1.2em;
+}
+
+/* Estilos Para la Barra De Navegación (Header) */
+
+.titulo_form{
+    text-align: center;
+}
+
+.header{
+    height: auto;
+    width: 100%;
+    background-color: #000000;
+}
+
+.navegacion{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header .navegacion ul{
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.header .navegacion ul li{
+    list-style: none;
+    padding: 22px 25px;
+}
+
+.header .navegacion ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+}
+
+.header .navegacion ul li a::after{
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #ffffff;
+    transition: width 0.3s ease-in-out;
+}
+
+.header .navegacion ul li a:hover::after{
+    width: 100%;
+}
+
+/* Titulo Del Index */
+
+.hdostitulo{
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Flex Para Index (Pagina Principal) */
+
+.contenido{
+    display: flex;
+    gap: 2rem;
+    padding: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.contend{
+    flex: 2;
+    padding: 1.5em;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.contend:hover{
+    transform: translateY(-5px); 
+    border-color: #000000;
+}
+
+.contenddos{
+    flex: 2;
+    padding: 1.5em;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.contenddos:hover{
+    transform: translateY(-5px); 
+    border-color: #000000; 
+}
+
+/* CSS Para El Formulario */
+
+.contenido_form{
+    width: 100%;
+    max-width: 500px;
+    background-color: #212121;
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3); 
+    color: #ffffff;
+}
+
+.contenido_form div label{
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contenido_form input{
+    display: block;
+    padding: 8px;
+    margin-bottom: 15px;
+    width: 100%; 
+}
+
+/* CSS Para La De Subir Archivos */
+
+.campo_archivo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.campo_archivo input[type="file"] {
+    display: none;
+}
+
+/* CSS Para El Botón "Elegir Archivo" */
+
+.btn_elegir{
+    background-color: #ffffff;
+    color: #000000;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+.btn_elegir:hover{
+    background-color: #4780FC;
+    color: #ffffff;
+}
+
+/* CSS Para El Botón Enviar Hecho En contenedor_enviar */
+
+.contenedor_enviar{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.btn_enviar{
+    background-color: #ffffff;
+    color: #000000;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.btn_enviar:hover{
+    background-color: #4780FC;
+    color: #ffffff;
+}
+
+/* Footer (Pie De Pagina) */
+
+.footer{
+    text-align: center;
+    padding: 2rem;
+    margin-top: 5rem;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(136, 33, 33, 0.05);
+}

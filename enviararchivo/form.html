@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subir Archivo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+    <header class="header">
+        <nav class="navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="form.html">Formulario</a></li>
+                <li><a href="gestor.php">Gestor Documental</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido_form">
+        <h2 class="titulo_form">Sube Un Documento</h2> <br>
+        
+        <!-- El puente clave: action apunta al procesador PHP y enctype permite enviar archivos -->
+        <form action="subir.php" method="POST" enctype="multipart/form-data">
+            
+            <div class="campo">
+                <label for="nombre">Nombres:</label>
+                <input type="text" id="nombre" name="nombre_usuario" required placeholder="Nombres Completos">
+            </div><br>
+
+            <div class="campo">
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo_usuario" placeholder="Correo Personal">
+            </div><br>
+
+            <div class="campo_archivo">
+                <label class="titulo_archivo">Selecciona el archivo</label>
+                <label for="archivo" class="btn_elegir">Elegir archivo</label>
+                <input type="file" id="archivo" name="archivo_usuario" accept=".pdf,.png,.jpg" required>
+            </div><br>
+
+            <div class="contenedor_enviar">
+                <button type="submit" class="btn_enviar">Subir Archivo</button>
+            </div>
+        </form>
+    </main><br>
+
+    <footer class="footer">
+        <p>@JuanConza / jconza06@gmail.com</p>
+    </footer>
+
+</body>
+</html>

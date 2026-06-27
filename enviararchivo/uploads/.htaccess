@@ -1,0 +1,22 @@
+# ARCHIVO DE SEGURIDAD PARA CARPETA DE SUBIDAS (.htaccess)
+# Colocar este archivo directamente dentro de la carpeta /uploads
+
+# 1. Desactivar por completo el motor de ejecución de PHP en este directorio.
+# Si un atacante logra subir un script malicioso '.php', el servidor no lo ejecutará.
+php_flag engine off
+
+# 2. Evitar que los usuarios puedan listar o ver los archivos de esta carpeta
+# si entran directamente a 'http://localhost/gestorarchivos/enviararchivo/uploads/'
+Options -Indexes
+
+# 3. Denegar la ejecución de cualquier script o archivo ejecutable conocido.
+# Fuerza a que el servidor trate a estos formatos como texto plano inofensivo.
+<FilesMatch "\.(php|php3|php4|php5|phtml|pl|py|jsp|asp|sh|cgi)$">
+    ForceType text/plain
+    Deny from all
+</FilesMatch>
+
+# 4. Cabecera de seguridad extra para evitar la descarga automática de ejecutables camuflados
+<FilesMatch "\.(?i:pdf|png|jpg|jpeg|docx)$">
+    Header set X-Content-Type-Options "nosniff"
+</FilesMatch>
